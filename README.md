@@ -1,7 +1,7 @@
-# Network music player with 2.1 amplifier, two-way speakers and subwoofer (Raspberry Pi 4, compatible with Volumio)
+# Volumio on Raspberry Pi: network music player with 2.1 amplifier, two-way speakers and subwoofer
 
 > 📖 **Full article with step-by-step explanations (in Italian):**  
-> **[Lettore di rete con Volumio, ampli 2.1, casse e subwoofer - www.emgi.it](https://www.emgi.it/2026/12/23/lettore-di-rete-volumio-ampli-casse-subwoofer/)**
+> **[Volumio su Raspberry Pi: lettore di rete con ampli 2.1, casse e subwoofer - www.emgi.it](https://www.emgi.it/2026/12/23/lettore-di-rete-volumio-ampli-casse-subwoofer/)**
 >
 > More electronics, Arduino, ESP32, Home Assistant and 3D printing projects at **[www.emgi.it](https://www.emgi.it)**
 
@@ -9,7 +9,7 @@
 
 > Enclosure, speakers and subwoofer are designed and checked on the computer, but **nothing has been built or tested yet**. Images are renders and drawings. Some dimensions come from datasheets or from similar parts: see [Measure before you print or cut](#measure-before-you-print-or-cut). Photos, tests and fixes will follow.
 
-A complete home audio system from one mains cable: a 3D printed tabletop unit with a **Raspberry Pi 4** running Volumio, an **ES9023 I2S DAC** and a **ZK-MT21 2.1 amplifier**, plus a pair of **two-way speakers** and an 8" **bass-reflex subwoofer**, built in wood and fully covered with 3D printed panels.
+A complete home audio system from one mains cable, based on **Volumio running on a Raspberry Pi 4**: a 3D printed tabletop unit with the Raspberry Pi, an **ES9023 I2S DAC** and a **ZK-MT21 2.1 amplifier**, plus a pair of **two-way speakers** and an 8" **bass-reflex subwoofer**, built in wood and fully covered with 3D printed panels.
 
 ## What it does
 
