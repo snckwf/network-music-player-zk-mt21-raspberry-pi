@@ -113,6 +113,6 @@ for y in (40, 178, 316, 454):
 quota(ax, (W, 0), (W, Y(454)), "40", 24); quota(ax, (0, 0), (9, 0), "9", -22, fs=8)
 ax.text(W / 2, -38, "10 viti da legno 4 x 40, a 9 mm dal bordo", ha="center", fontsize=10)
 ax.set_xlim(-75, 245)
-fig.text(.5, .055, "Fronte e fianchi incollati. Retro avvitato su guarnizione, così puoi riaprire per crossover e materiale fonoassorbente.", ha="center", fontsize=11.5)
+fig.text(.5, .055, "Corpo e fronte con silicone nero e viti 4 x 50. Retro avvitato su guarnizione, così puoi riaprire per crossover e materiale fonoassorbente.", ha="center", fontsize=11.5)
 fig.text(.5, .028, "Interno 160 x 196 x 458. Il tweeter sta in alto, all'altezza delle orecchie se la cassa è su un mobile o uno stativo.", ha="center", fontsize=11.5)
 salva(fig, "disegno_quotato")

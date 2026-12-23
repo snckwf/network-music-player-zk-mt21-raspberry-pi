@@ -23,6 +23,9 @@ SETTO_FIN = (100, 130)      # finestra larghezza x profondita'
 PR_FORO, PR_FL, PR_Y = 48, 55, 412
 # viti del retro: (x, y dal bordo alto)
 VITI = [(x, y) for x in (9, W - 9) for y in (40, 178, 316, 454)] + [(W / 2, 9), (W / 2, H - 9)]
+# assemblaggio: silicone nero nelle giunte e poi viti 4 x 50 svasate
+VITI_CORPO = (40, 156)      # sui fianchi, dal bordo davanti; al centro dello spessore di sopra, setto e sotto
+VITI_FRONTE = VITI          # stesse posizioni del retro
 # crossover sul retro, zona libera
 XO_Y = (60, 300)
 XO_L = 140

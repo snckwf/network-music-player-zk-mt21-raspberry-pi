@@ -9,7 +9,7 @@
 
 > Enclosure, speakers and subwoofer are designed and checked on the computer, but **nothing has been built or tested yet**. Images are renders and drawings. Some dimensions come from datasheets or from similar parts: see [Measure before you print or cut](#measure-before-you-print-or-cut). Photos, tests and fixes will follow.
 
-A complete home audio system from one mains cable: a 3D printed tabletop unit with a **Raspberry Pi 4** running Volumio, an **ES9023 I2S DAC** and a **ZK-MT21 2.1 amplifier**, plus a pair of wooden **two-way speakers** and an 8" **bass-reflex subwoofer**.
+A complete home audio system from one mains cable: a 3D printed tabletop unit with a **Raspberry Pi 4** running Volumio, an **ES9023 I2S DAC** and a **ZK-MT21 2.1 amplifier**, plus a pair of **two-way speakers** and an 8" **bass-reflex subwoofer**, built in wood and fully covered with 3D printed panels.
 
 ## What it does
 
@@ -61,7 +61,7 @@ The complete screw and insert list is in the assembly guides.
 | Display board | 35.4×33.5 mm, room for 40.5×37.5 | the glass must not touch the plastic |
 | 12 V power supply | 45 mm maximum height | calipers |
 | Woofer and tweeter cut-outs | 145 and 73 mm | 1:1 templates, printed on A4 at 100 % |
-| Printed speaker bezels | 99, 166 and 217.5 mm | print `anelli_prova` (test rings) first |
+| Driver holes in the printed panels | 99, 166 and 217.5 mm | print `anelli_prova` (test rings) first |
 
 ## Wiring
 
@@ -127,22 +127,21 @@ The amplifier is held only by its five potentiometers: their own M7 nuts are tig
 
 ## Two-colour parts on a single-colour printer
 
-You do not need a multi-colour printer: **pause the print and swap the filament by hand**. Every part starts in green and changes to black once, but the layer is not the same.
+You do not need a multi-colour printer: **pause the print and swap the filament by hand**. Every part starts in green and changes to black once, always before layer 12.
 
 | Part | Start with | Change | Ironing |
 |---|---|---|---|
 | Case front (4 versions) and back | translucent green | before layer 12: black to the end | yes |
 | Supports behind the case front and back | black | – | no |
-| Speaker bezels and subwoofer ring | green | before layer 22: black to the end | no |
 | LEFT / RIGHT / SUB labels | green | before layer 12: black to the end | no |
 | Knobs | multi-colour 3MF only | use the ones supplied with the amplifier | – |
 
 1. Import the **STL** and do not rotate it: it is already oriented.
 2. Set 0.2 mm layers, **first layer included**.
-3. For the case front and back set **100 % infill** and turn on **ironing**, topmost surface only. The speaker parts are printed face up too, without ironing.
-4. Slice, open the preview and go to the layer of the change: 12 for the case panels and the labels, 22 for the speaker bezels and the subwoofer ring. Many slicers show the top of the layer, so 2.40 and 4.40 mm: the pause happens at 2.2 and 4.2 mm, when the layers below are finished.
+3. For the case front and back set **100 % infill** and turn on **ironing**, topmost surface only. The speaker labels are printed face up too, without ironing. The black speaker panels are one colour, with the visible side on a clean textured plate.
+4. Slice, open the preview and go to layer 12. Many slicers show the top of the layer, so 2.40 mm: the pause happens at 2.2 mm, when the layers below are finished.
 5. In Anycubic Slicer Next, right-click the **+** on the slider and add a pause. Other slicers have a similar pause or filament change command.
-6. Do not put labels and bezels on the same plate: their change is at a different layer.
+6. Load the first colour of the table: green.
 7. Print. At the pause swap the filament and **purge 60 to 80 mm** until the colour comes out clean.
 8. Remove the purged strand (hot nozzle!) and resume **without moving the part or the bed**.
 
@@ -159,7 +158,22 @@ Ironing only the topmost surface keeps the nozzle off the green bottom of the le
 
 The tuning and the −3 dB point (about 39 Hz) are **calculated, not measured**. Wire the two 8 Ω voice coils of the subwoofer **in parallel** (4 Ω). **Why there is no midrange driver:** with the subwoofer the system is already three-way, and the woofer and tweeter cover the midrange. A similar 165 mm woofer reaches 6 kHz and similar tweeters start at 3 to 3.5 kHz, so the ranges overlap. A midrange would need a 3-way crossover, a separate sealed chamber and a new front panel. What matters is the crossover frequency: about 3.5 to 5 kHz with drivers like these. The figures come from similar models, so check yours.
 
-Printed trims (edge profiles, corners, bezels, port flange, labels, feet): about 635 g of PETG, 45 g of TPU, 30 hours. Their two-colour 3MF files open in Anycubic Slicer Next with both colours assigned, but have not been printed yet; the separate STL parts are included as a fallback.
+**Wood assembly:** neutral black silicone in every joint, then 4×50 countersunk screws: 22 for each speaker, 26 for the subwoofer. No dowels and no wood glue. Paint the wood matt black **before** the silicone, with masking tape on the joints, because paint and adhesive do not stick to silicone. Wait 48 hours before fitting the drivers and the printed panels. The back is screwed on a gasket (10 screws 4×40) and stays removable.
+
+### 3D printed cladding
+
+![Speakers and subwoofer with the printed cladding](images/rifiniture.png)
+
+Every face is covered with 3D printed parts, so no wood is visible: 1.6 mm **black panels**, **green corners and profiles on every edge**, two-colour labels, black port flange, TPU feet. The **drivers stay in plain view**: their flange sits in the panel hole and they come out without touching the panel. On the back, glue panel, corners and profiles **only to the back board**, so it still comes off in one piece.
+
+| Group | Filament | Time |
+|---|---|---|
+| Black: all the panels (`copertura_*`) and the port flange | 2570 g PETG | 83 h |
+| Green: 24 corners and 52 profiles | 805 g PETG | 31 h |
+| Two colours: 3 labels | 47 g PETG | 2 h |
+| 12 feet | 45 g TPU | 4 h |
+
+About 121 hours in total, no supports (from trial slicing). The largest panel is 330.4×330.4 mm: **a large bed is needed**. The number of copies of each part is in the cladding guide (`docs/guida_rifiniture.html`). The two-colour 3MF file of the labels opens in Anycubic Slicer Next with both colours assigned; the separate STL parts are included as a fallback.
 
 ## Software
 
@@ -184,13 +198,13 @@ Do **not** assign GPIO12 and GPIO13 in the GPIO Buttons plugin. Full instruction
 |---|---|
 | `enclosure/` | STL, two-colour 3MF, STEP, FreeCAD model, print instructions (`stampa.md`, Italian) |
 | `speakers/`, `subwoofer/` | cut plans, dimensioned drawings, 1:1 templates, CAD models |
-| `trims/` | printed trims: STL, two-colour 3MF, STEP |
+| `trims/` | printed cladding: panels, profiles, corners, labels, port flange, feet (STL, STEP, FreeCAD, two-colour 3MF of the labels) |
 | `raspberry/` | Python service for the shutdown and reboot buttons |
 | `docs/` | assembly and wiring guides (in Italian: download and open in the browser) |
 | `images/` | renders and wiring diagrams |
 | `downloads/` | everything in two zip files |
 
-File names are in Italian (`frontale` = front, `retro` = back, `solaio` = middle floor, `coperchio` = top, `supporto` = support, `schermo` = light shield, `corpo` = middle shell).
+File names are in Italian (`frontale` = front, `retro` = back, `solaio` = middle floor, `coperchio` = top, `supporto` = support, `schermo` = light shield, `corpo` = middle shell, `copertura` = cover panel, `angolare` = corner, `profilo` = edge profile, `fianco` = side, `fronte` = front, `sopra` = top, `sotto` = bottom, `alto` / `basso` = upper / lower).
 
 Volumio is a trademark of its owner. This is an independent project, not affiliated with or endorsed by Volumio.
 
