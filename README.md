@@ -110,7 +110,7 @@ Calculated to keep the round-trip cable resistance below 0.2 Ω. Solder a male R
 
 ## Enclosure
 
-348×150×119 mm plus knobs, two floors: mains and power supplies below, low voltage above. Base and middle floor in **V-0 flame-retardant PETG**, the rest in PETG. No PLA except for the knobs, no supports, 0.20 mm layers **including the first one**.
+348×150×119 mm plus knobs (124 mm high with the feet), two floors: mains and power supplies below, low voltage above. Base and middle floor in **V-0 flame-retardant PETG**, the rest in PETG. No PLA except for the knobs, no supports, 0.20 mm layers **including the first one**.
 
 Front and back are **one-piece** flat 3 mm panels, printed visible side up: 2.2 mm of translucent green, then 0.8 mm of black with empty lettering, and the top layer is **ironed** smooth. Display, buttons and light shields sit on a **separate black support** behind the panel.
 
@@ -123,7 +123,7 @@ Front and back are **one-piece** flat 3 mm panels, printed visible side up: 2.2 
 
 ![Filament change](images/cambio_filamento.png)
 
-The amplifier is held only by its five potentiometers: their own M7 nuts are tightened from the front, with no posts and no screws, and the printed knobs (Ø 15.5×14 mm) hide them. **Measure the potentiometer pitch of your board before printing the front.** The whole case takes about 900 g of PETG (176 g translucent green) and about 45 hours, with no supports (from trial slicing). **A large bed is needed**: base, middle shell and top are 348 mm long, plus the brim. The files are set up for a 420 mm bed.
+The amplifier is held only by its five potentiometers: their own M7 nuts are tightened from the front, with no posts and no screws, and the printed knobs (Ø 15.5×14 mm) hide them. **Measure the potentiometer pitch of your board before printing the front.** The whole case takes about 900 g of PETG (176 g translucent green) and about 45 hours, with no supports (from trial slicing). Five small TPU 95A feet (6 g and 16 minutes for all five) are glued into 1 mm deep pockets under the base, four at the corners and one in the centre. **A large bed is needed**: base, middle shell and top are 348 mm long, plus the brim. The files are set up for a 420 mm bed.
 
 ## Two-colour parts on a single-colour printer
 
@@ -158,22 +158,24 @@ Ironing only the topmost surface keeps the nozzle off the green bottom of the le
 
 The tuning and the −3 dB point (about 39 Hz) are **calculated, not measured**. Wire the two 8 Ω voice coils of the subwoofer **in parallel** (4 Ω). **Why there is no midrange driver:** with the subwoofer the system is already three-way, and the woofer and tweeter cover the midrange. A similar 165 mm woofer reaches 6 kHz and similar tweeters start at 3 to 3.5 kHz, so the ranges overlap. A midrange would need a 3-way crossover, a separate sealed chamber and a new front panel. What matters is the crossover frequency: about 3.5 to 5 kHz with drivers like these. The figures come from similar models, so check yours.
 
-**Wood assembly:** neutral black silicone in every joint, then 4×50 countersunk screws: 22 for each speaker, 26 for the subwoofer. No dowels and no wood glue. Wipe off any silicone outside the joints: the panel adhesive does not stick to it. Wait 48 hours before fitting the drivers and the printed panels. The back is screwed on a gasket (10 screws 4×40) and stays removable.
+**Wood assembly:** neutral black silicone in every joint, then 4×50 countersunk screws: 22 for each speaker, 26 for the subwoofer. The feet use one 3.5×20 countersunk screw each, with the head 10 mm above the floor. No dowels and no wood glue. Wipe off any silicone outside the joints: the panel adhesive does not stick to it. Wait 48 hours before fitting the drivers and the printed panels. The back is screwed on a gasket (10 screws 4×40) and stays removable.
 
 ### 3D printed cladding
 
 ![Speakers and subwoofer with the printed cladding](images/rifiniture.png)
 
+![Subwoofer from below, with the TPU feet](images/subwoofer_sotto.png)
+
 Every face is covered with 3D printed parts, so no wood is visible: 1.6 mm **black panels**, **green corners and profiles on every edge**, two-colour labels, black port flange, TPU feet. Glue the parts to the wood with **black** MS polymer adhesive: it hides the wood in the 0.3 mm gaps between them. Put a strip of 15 mm black insulating tape on the body, 20 mm from its back edge. The **drivers stay in plain view**: their flange sits in the panel hole and they come out without touching the panel. On the back, glue panel, corners and profiles **only to the back board**, so it still comes off in one piece.
 
 | Group | Filament | Time |
 |---|---|---|
-| Black: all the panels (`copertura_*`) and the port flange | 2570 g PETG | 83 h |
+| Black: all the panels (`copertura_*`) and the port flange | 2590 g PETG | 84 h |
 | Green: 24 corners and 52 profiles | 805 g PETG | 31 h |
 | Two colours: 3 labels | 47 g PETG | 2 h |
-| 12 feet (2 perimeters, 15 % gyroid, to damp vibration) | 45 g TPU | 4 h |
+| 12 feet, 60 × 15 mm (3 perimeters, 20 % gyroid, to damp vibration) | 156 g TPU | 13 h |
 
-About 121 hours in total, no supports (from trial slicing). The largest panel is 330.4×330.4 mm: **a large bed is needed**. The number of copies of each part is in the cladding guide (`docs/guida_rifiniture.html`). The two-colour 3MF file of the labels opens in Anycubic Slicer Next with both colours assigned; the separate STL parts are included as a fallback.
+About 131 hours in total, no supports (from trial slicing). The largest panel is 330.4×330.4 mm: **a large bed is needed**. The number of copies of each part is in the cladding guide (`docs/guida_rifiniture.html`). The two-colour 3MF file of the labels opens in Anycubic Slicer Next with both colours assigned; the separate STL parts are included as a fallback.
 
 ## Software
 

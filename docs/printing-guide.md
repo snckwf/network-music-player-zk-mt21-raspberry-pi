@@ -3,7 +3,7 @@ Tabletop enclosure for a network music player **compatible with Volumio**: Raspb
 
 Checked in CAD and sliced, but **not printed or tested yet**. Images are renders. Some dimensions come from datasheets or similar parts: **measure your parts first, above all the pitch of the amplifier potentiometers.** I will add photos after the first print.
 
-- 348 x 150 x 119 mm, two floors: 230 V below, low voltage above
+- 348 x 150 x 119 mm (124 mm with the feet), two floors: 230 V below, low voltage above
 - no screws on the front, back-lit labels, light shields around the LEDs
 - ironed two-colour front and back with **one filament change**
 - **four fronts to choose from**: A MUSIC PLAYER lettering, B spectrum bars (shown), C sound wave, D wide spectrum (wider: it needs its own light shield `supporto_marchio_d` and two 300 mm LED strips)
@@ -16,7 +16,7 @@ Checked in CAD and sliced, but **not printed or tested yet**. Images are renders
 - **Multi-colour printer:** 3MF files, colours already assigned.
 - Large bed needed: the front and back are 342 mm wide, the subwoofer panels are up to 330.4 x 330.4 mm.
 
-The whole case takes about 900 g of PETG (176 g translucent green) and about 45 hours, with no supports (from trial slicing). **A large bed is needed**: base, middle shell and top are 348 mm long, plus the brim. The files are set up for a 420 mm bed. Speaker and subwoofer cladding: about 3.4 kg of PETG (2570 g black, 805 g green, 47 g for the two-colour labels), 45 g of TPU for the feet (2 perimeters, 15 % gyroid, to damp vibration) and about 121 h in total. The largest panel is 330.4 x 330.4 mm. The two-colour 3MF file of the labels opens in Anycubic Slicer Next with both colours assigned; the separate STL parts are included.
+The whole case takes about 900 g of PETG (176 g translucent green) and about 45 hours, with no supports (from trial slicing). Five small TPU feet (`piedino.stl` in the enclosure folder, 6 g and 16 minutes for all five, 3 perimeters, 20 % gyroid) are glued into shallow pockets under the base. **A large bed is needed**: base, middle shell and top are 348 mm long, plus the brim. The files are set up for a 420 mm bed. Speaker and subwoofer cladding: about 3.4 kg of PETG (2590 g black, 805 g green, 47 g for the two-colour labels), 156 g of TPU for the feet (3 perimeters, 20 % gyroid, to damp vibration) and about 131 h in total. The largest panel is 330.4 x 330.4 mm. The two-colour 3MF file of the labels opens in Anycubic Slicer Next with both colours assigned; the separate STL parts are included.
 
 All STL and 3MF files are in the zip package. The STL file on its own is only a preview of all the parts. The PDF guides are in Italian, with many pictures.
 
@@ -48,7 +48,7 @@ Ironing only the topmost surface keeps the nozzle off the green bottom of the le
 3. Measure display board, fans, power supplies and RCA plates.
 
 ## Extra materials
-20 M3 heat-set inserts and black countersunk M3 screws (full list in the guide), 2.5 mm self-tapping screws, 12 V white LED strip, soft washers for the display, 40x40 metal grilles, neutral black silicone, 4x50 countersunk wood screws, black MS polymer construction adhesive and black tape for the speakers.
+20 M3 heat-set inserts and black countersunk M3 screws (full list in the guide), 2.5 mm self-tapping screws, 12 V white LED strip, soft washers for the display, 40x40 metal grilles, neutral black silicone, 4x50 and 3.5x20 countersunk wood screws, black MS polymer construction adhesive and black tape for the speakers.
 
 ## Safety
 Mains voltage inside: earth connection, T2A fuse and closed compartment are mandatory. Always unplug before opening. If you are not familiar with mains wiring, ask an electrician.

@@ -14,7 +14,7 @@ Stampante delle prove: **Anycubic Kobra 3 Max, ugello 0,4, piatto 420 x 420**. S
 | `step/` | i pezzi in posizione di montaggio e `assieme.step` (frontale B) |
 | `freecad/` | `lettore_zk_mt21.FCStd`: assieme con il foglio `Parametri` (frontale B) |
 | `img/` | viste dell'assieme, esploso, interno, le varianti del frontale, `cambio_filamento.png` |
-| `guide/` (nel repository: `docs/`) | `guida_montaggio.html` (18 passi) e `guida_cablaggio.html` (schemi, fili, prima accensione) |
+| `guide/` (nel repository: `docs/`) | `guida_montaggio.html` (19 passi) e `guida_cablaggio.html` (schemi, fili, prima accensione) |
 | `raspberry/` | programma dei pulsanti rosso (spegnimento) e giallo (riavvio), istruzioni in `LEGGIMI.md` |
 
 ## Il frontale: 4 disegni a scelta
@@ -44,6 +44,7 @@ Si stampa **un solo frontale**. Con il D si stampa `supporto_marchio_d` al posto
 1. frontale e retro, poi supporto_frontale, supporto_marchio, schermi retro, piastra_v0_retro.
 2. base, solaio, corpo, coperchio.
 3. manopole (solo con stampante multicolore; altrimenti si usano quelle del ZK-MT21).
+4. 5 piedini in TPU.
 
 ## 2. Pezzi
 Tutti **senza supporti**. Strato 0,2, **primo strato 0,2** (serve per il cambio colore a quota fissa). Tempi e grammi dallo slicing di prova
@@ -66,8 +67,11 @@ Tutti **senza supporti**. Strato 0,2, **primo strato 0,2** (serve per il cambio 
 | corpo (348 x 150) | 1 | PETG nero | capovolto | 3 h 59 min | 82 |
 | coperchio (348 x 150) | 1 | PETG nero | faccia esterna sul piatto | 4 h 57 min | 121 |
 | manopole (5, un .3mf) | 5 | **PLA** nero + verde | testa sul piatto | 35 min | 9,3 nero + 1,4 verde |
+| piedino (d 20 a contatto col fondo, d 16 a terra, alto 6) | 5 | **TPU 95A** nero | lato largo sul piatto | 16 min (5 pezzi) | 5,7 (5 pezzi) |
 
-Totale indicativo: circa 900 g di PETG (di cui circa 176 g verde) + 11 g di PLA; circa 45 h di stampa.
+**Piedini in TPU:** profilo TPU dello slicer, 3 perimetri, 20 % gyroid, senza supporti; TPU asciutto. Si stampa 5 volte `piedino.stl` (stesso piatto). Si incollano nei 5 incavi del fondo della base (4 agli angoli, 1 al centro; d 20,6, profondi 1 mm: sporgono 5 mm) con cianoacrilato in gel o colla poliuretanica flessibile (guida di montaggio, passo 18).
+
+Totale indicativo: circa 900 g di PETG (di cui circa 176 g verde) + 11 g di PLA + 5,7 g di TPU; circa 45 h di stampa.
 
 ## 3. Parametri PETG (Kobra 3 Max 0,4)
 - Ugello 235 C il primo strato, 225 C dopo; piatto 75 C, PEI pulito con alcol (su PEI liscio un velo di colla stick)
