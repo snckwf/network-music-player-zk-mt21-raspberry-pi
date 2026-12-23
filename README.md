@@ -158,20 +158,20 @@ Ironing only the topmost surface keeps the nozzle off the green bottom of the le
 
 The tuning and the −3 dB point (about 39 Hz) are **calculated, not measured**. Wire the two 8 Ω voice coils of the subwoofer **in parallel** (4 Ω). **Why there is no midrange driver:** with the subwoofer the system is already three-way, and the woofer and tweeter cover the midrange. A similar 165 mm woofer reaches 6 kHz and similar tweeters start at 3 to 3.5 kHz, so the ranges overlap. A midrange would need a 3-way crossover, a separate sealed chamber and a new front panel. What matters is the crossover frequency: about 3.5 to 5 kHz with drivers like these. The figures come from similar models, so check yours.
 
-**Wood assembly:** neutral black silicone in every joint, then 4×50 countersunk screws: 22 for each speaker, 26 for the subwoofer. No dowels and no wood glue. Paint the wood matt black **before** the silicone, with masking tape on the joints, because paint and adhesive do not stick to silicone. Wait 48 hours before fitting the drivers and the printed panels. The back is screwed on a gasket (10 screws 4×40) and stays removable.
+**Wood assembly:** neutral black silicone in every joint, then 4×50 countersunk screws: 22 for each speaker, 26 for the subwoofer. No dowels and no wood glue. Wipe off any silicone outside the joints: the panel adhesive does not stick to it. Wait 48 hours before fitting the drivers and the printed panels. The back is screwed on a gasket (10 screws 4×40) and stays removable.
 
 ### 3D printed cladding
 
 ![Speakers and subwoofer with the printed cladding](images/rifiniture.png)
 
-Every face is covered with 3D printed parts, so no wood is visible: 1.6 mm **black panels**, **green corners and profiles on every edge**, two-colour labels, black port flange, TPU feet. The **drivers stay in plain view**: their flange sits in the panel hole and they come out without touching the panel. On the back, glue panel, corners and profiles **only to the back board**, so it still comes off in one piece.
+Every face is covered with 3D printed parts, so no wood is visible: 1.6 mm **black panels**, **green corners and profiles on every edge**, two-colour labels, black port flange, TPU feet. Glue the parts to the wood with **black** MS polymer adhesive: it hides the wood in the 0.3 mm gaps between them. Put a strip of 15 mm black insulating tape on the body, 20 mm from its back edge. The **drivers stay in plain view**: their flange sits in the panel hole and they come out without touching the panel. On the back, glue panel, corners and profiles **only to the back board**, so it still comes off in one piece.
 
 | Group | Filament | Time |
 |---|---|---|
 | Black: all the panels (`copertura_*`) and the port flange | 2570 g PETG | 83 h |
 | Green: 24 corners and 52 profiles | 805 g PETG | 31 h |
 | Two colours: 3 labels | 47 g PETG | 2 h |
-| 12 feet | 45 g TPU | 4 h |
+| 12 feet (2 perimeters, 15 % gyroid, to damp vibration) | 45 g TPU | 4 h |
 
 About 121 hours in total, no supports (from trial slicing). The largest panel is 330.4×330.4 mm: **a large bed is needed**. The number of copies of each part is in the cladding guide (`docs/guida_rifiniture.html`). The two-colour 3MF file of the labels opens in Anycubic Slicer Next with both colours assigned; the separate STL parts are included as a fallback.
 
