@@ -164,7 +164,18 @@ Printed trims (edge profiles, corners, bezels, port flange, labels, feet): about
 
 Volumio with an I2S DAC output (HiFiBerry DAC / R-Pi DAC, still to be tested on the real board), **Software** mixer, **MPD OLED** plugin for the display, **GPIO Buttons** plugin for the music buttons. Do not use the plugin's example pins: GPIO18 is used by the DAC, GPIO3 by the display.
 
-> The red and yellow buttons need a small separate service, **not written yet**. Until then shut down from Volumio before cutting the power.
+### Shutdown and reboot buttons
+
+The plugin does not handle long presses or reboot, so `raspberry/` contains a small Python service (standard library only). Hold the **red** button (GPIO12) for 2 seconds to shut down, the **yellow** one (GPIO13) for 2 seconds to reboot. Short presses, both buttons together, or a button held at power-on do nothing.
+
+> **Tested in simulation only, not on a real Raspberry Pi yet.**
+
+1. Enable SSH on `volumio.local/dev`.
+2. Copy the `raspberry` folder to `/home/volumio/pulsanti` with `scp`.
+3. Dry run, nothing is shut down: `sudo python3 pulsanti_volumio.py --prova`
+4. Install: `sudo bash installa.sh`, then reboot once.
+
+Do **not** assign GPIO12 and GPIO13 in the GPIO Buttons plugin. Full instructions are in `raspberry/LEGGIMI.md` (Italian).
 
 ## Files
 
@@ -173,6 +184,7 @@ Volumio with an I2S DAC output (HiFiBerry DAC / R-Pi DAC, still to be tested on 
 | `enclosure/` | STL, two-colour 3MF, STEP, FreeCAD model, print instructions (`stampa.md`, Italian) |
 | `speakers/`, `subwoofer/` | cut plans, dimensioned drawings, 1:1 templates, CAD models |
 | `trims/` | printed trims: STL, two-colour 3MF, STEP |
+| `raspberry/` | Python service for the shutdown and reboot buttons |
 | `docs/` | assembly and wiring guides (in Italian: download and open in the browser) |
 | `images/` | renders and wiring diagrams |
 | `downloads/` | everything in two zip files |

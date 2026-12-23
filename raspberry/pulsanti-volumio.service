@@ -1,0 +1,16 @@
+[Unit]
+Description=Pulsanti ROSSO (spegnimento, GPIO12) e GIALLO (riavvio, GPIO13) del lettore volumio_zk_mt21
+Documentation=file:///home/volumio/pulsanti/LEGGIMI.md
+# Nessuna dipendenza da Volumio: funziona anche se Volumio e' bloccato.
+
+[Service]
+Type=simple
+User=root
+Environment=PYTHONIOENCODING=utf-8
+Environment=PYTHONDONTWRITEBYTECODE=1
+ExecStart=/usr/bin/python3 -u /usr/local/bin/pulsanti_volumio.py
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

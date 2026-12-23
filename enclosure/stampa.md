@@ -17,6 +17,7 @@ Stampante delle prove: **Anycubic Kobra 3 Max, ugello 0,4, piatto 420 x 420**. S
 | `freecad/` | `lettore_zk_mt21.FCStd`: assieme con il foglio `Parametri` (frontale B) |
 | `img/` | viste dell'assieme, esploso, interno, le varianti del frontale, `cambio_filamento.png` |
 | `guide/` (nel repository: `docs/`) | `guida_montaggio.html` (18 passi) e `guida_cablaggio.html` (schemi, fili, prima accensione) |
+| `raspberry/` | programma dei pulsanti rosso (spegnimento) e giallo (riavvio), istruzioni in `LEGGIMI.md` |
 
 ## Il frontale: 4 disegni a scelta
 Quattro disegni luminosi (immagini in `img/`):
