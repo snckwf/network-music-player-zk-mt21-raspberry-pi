@@ -1,5 +1,5 @@
 # Lettore di rete ZK-MT21 - istruzioni di stampa
-**Progetto in corso: niente e' ancora stato stampato ne' montato, le misure dei componenti sono ipotesi. Stampa prima i provini.**
+**Niente e' ancora stato stampato ne' montato, le misure dei componenti sono ipotesi. Stampa prima i provini.**
 
 Contenitore per Raspberry Pi 4 + DAC ES9023 + amplificatore ZK-MT21, esterno **348 x 150 x 119 mm**.
 Frontale e retro in **pezzo unico stampato con la faccia in ALTO**: verde (traslucido) sotto, nero sopra, con scritte e disegni vuoti nel nero

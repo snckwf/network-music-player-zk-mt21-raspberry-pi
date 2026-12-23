@@ -1,7 +1,7 @@
 # Printing guide and model page text
 Tabletop enclosure for a network music player **compatible with Volumio**: Raspberry Pi 4, ES9023 I2S DAC, ZK-MT21 2.1 amplifier, 1.3" OLED, two power supplies and three fans. It comes with printed trims for a pair of wooden two-way speakers and an 8" subwoofer.
 
-🚧 **Work in progress:** checked in CAD and sliced, but **not printed or tested yet**. Images are renders. Some dimensions come from datasheets or similar parts: **print the test pieces and measure your parts first.** I will add photos after the first print.
+Checked in CAD and sliced, but **not printed or tested yet**. Images are renders. Some dimensions come from datasheets or similar parts: **print the test pieces and measure your parts first.** I will add photos after the first print.
 
 - 348 x 150 x 119 mm, two floors: 230 V below, low voltage above
 - no screws on the front, back-lit labels, light shields around the LEDs

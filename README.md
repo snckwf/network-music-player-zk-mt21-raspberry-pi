@@ -7,7 +7,7 @@
 
 ![Network music player with speakers and subwoofer](images/cover.png)
 
-> 🚧 **Work in progress.** Enclosure, speakers and subwoofer are designed and checked on the computer, but **nothing has been built or tested yet**. Images are renders and drawings. Some dimensions come from datasheets or from similar parts: see [Measure before you print or cut](#measure-before-you-print-or-cut). Photos, tests and fixes will follow.
+> Enclosure, speakers and subwoofer are designed and checked on the computer, but **nothing has been built or tested yet**. Images are renders and drawings. Some dimensions come from datasheets or from similar parts: see [Measure before you print or cut](#measure-before-you-print-or-cut). Photos, tests and fixes will follow.
 
 A complete home audio system from one mains cable: a 3D printed tabletop unit with a **Raspberry Pi 4** running Volumio, an **ES9023 I2S DAC** and a **ZK-MT21 2.1 amplifier**, plus a pair of wooden **two-way speakers** and an 8" **bass-reflex subwoofer**.
 
