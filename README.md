@@ -33,7 +33,7 @@ Signal path: Volumio → I2S → DAC → ZK-MT21 → speakers and subwoofer.
 |---|---|---|
 | Raspberry Pi 4 (4 GB) + microSD | 1 | heatsink on the CPU |
 | Dual ES9023 I2S DAC board | 1 | on the 40-pin header |
-| ZK-MT21 2.1 amplifier | 1 | top cover removed |
+| ZK-MT21 2.1 amplifier | 1 | front plate and top cover removed |
 | 12 V 10 A power supply (200×100 mm) | 1 | amplifier, LEDs, fans |
 | 5 V 5 A power supply | 1 | Raspberry Pi only, through USB-C |
 | SH1106 1.3" I2C OLED | 1 | powered from 3.3 V |
@@ -56,9 +56,9 @@ The complete screw and insert list is in the assembly guides.
 
 | What | Value used | How to check |
 |---|---|---|
-| ZK-MT21 shafts | Ø 6 mm, 19 mm pitch | calipers, then one test knob |
+| ZK-MT21 potentiometers | Ø 6 mm shafts, 17.5 mm pitch, M7 nuts | **calipers, before printing the front**: boards may differ |
 | RCA plates | slots for 30 to 44 mm hole spacing | your plate |
-| Display board | 40.5×37.5 mm | the glass must not touch the plastic |
+| Display board | 35.4×33.5 mm, room for 40.5×37.5 | the glass must not touch the plastic |
 | 12 V power supply | 45 mm maximum height | calipers |
 | Woofer and tweeter cut-outs | 145 and 73 mm | 1:1 templates, printed on A4 at 100 % |
 | Printed speaker bezels | 99, 166 and 217.5 mm | print `anelli_prova` (test rings) first |
@@ -123,29 +123,30 @@ Front and back are **one-piece** flat 3 mm panels, printed visible side up: 2.2 
 
 ![Filament change](images/cambio_filamento.png)
 
-Print the two test pieces first. The whole case takes about 900 g of PETG (110 g translucent green) and about 45 hours, with no supports (from trial slicing). **A large bed is needed**: base, middle shell and top are 348 mm long, plus the brim. The files are set up for a 420 mm bed.
+The amplifier is held only by its five potentiometers: their own M7 nuts are tightened from the front, with no posts and no screws, and the printed knobs (Ø 15.5×14 mm) hide them. **Measure the potentiometer pitch of your board before printing the front.** The whole case takes about 900 g of PETG (176 g translucent green) and about 45 hours, with no supports (from trial slicing). **A large bed is needed**: base, middle shell and top are 348 mm long, plus the brim. The files are set up for a 420 mm bed.
 
 ## Two-colour parts on a single-colour printer
 
-You do not need a multi-colour printer: **pause the print and swap the filament by hand**. The order is not the same for every part.
+You do not need a multi-colour printer: **pause the print and swap the filament by hand**. Every part starts in green and changes to black once, but the layer is not the same.
 
-| Part | Start with | First change | Second change | Ironing |
-|---|---|---|---|---|
-| Case front (4 versions) and back | translucent green | before layer 12: black to the end | – | yes |
-| Supports behind the case front and back | black | – | – | no |
-| Speaker bezels, subwoofer ring, LEFT / RIGHT / SUB labels | black | before layer 5: green | before layer 9: black to the end | no |
-| Knobs | multi-colour 3MF only | use the ones supplied with the amplifier | – | – |
+| Part | Start with | Change | Ironing |
+|---|---|---|---|
+| Case front (4 versions) and back | translucent green | before layer 12: black to the end | yes |
+| Supports behind the case front and back | black | – | no |
+| Speaker bezels and subwoofer ring | green | before layer 22: black to the end | no |
+| LEFT / RIGHT / SUB labels | green | before layer 12: black to the end | no |
+| Knobs | multi-colour 3MF only | use the ones supplied with the amplifier | – |
 
 1. Import the **STL** and do not rotate it: it is already oriented.
 2. Set 0.2 mm layers, **first layer included**.
-3. For the case front and back turn on **ironing** of the top surfaces. For the speaker parts, printed face down, set 0.15 mm elephant foot compensation instead.
-4. Slice, open the preview and go to the layer of the change: 12 for the case panels, 5 for the speaker parts. Many slicers show the top of the layer, so 2.40 and 1.00 mm: the pause happens at 2.2 and 0.8 mm, when the layers below are finished.
+3. For the case front and back set **100 % infill** and turn on **ironing**, topmost surface only. The speaker parts are printed face up too, without ironing.
+4. Slice, open the preview and go to the layer of the change: 12 for the case panels and the labels, 22 for the speaker bezels and the subwoofer ring. Many slicers show the top of the layer, so 2.40 and 4.40 mm: the pause happens at 2.2 and 4.2 mm, when the layers below are finished.
 5. In Anycubic Slicer Next, right-click the **+** on the slider and add a pause. Other slicers have a similar pause or filament change command.
-6. For the speaker and subwoofer parts add a **second pause** at layer 9.
+6. Do not put labels and bezels on the same plate: their change is at a different layer.
 7. Print. At the pause swap the filament and **purge 60 to 80 mm** until the colour comes out clean.
 8. Remove the purged strand (hot nozzle!) and resume **without moving the part or the bed**.
 
-Ironing may smear the edges of the letters: print the lettering test **twice, with and without ironing**, and keep the better one. Never mix PLA and PETG in one part. If your printer ignores the pause, check whether it needs M600 or M601.
+Ironing only the topmost surface keeps the nozzle off the green bottom of the letters. If the edges still smear, print again without ironing. Never mix PLA and PETG in one part. If your printer ignores the pause, check whether it needs M600 or M601.
 
 ## Speakers and subwoofer
 
@@ -158,7 +159,7 @@ Ironing may smear the edges of the letters: print the lettering test **twice, wi
 
 The tuning and the −3 dB point (about 39 Hz) are **calculated, not measured**. Wire the two 8 Ω voice coils of the subwoofer **in parallel** (4 Ω). **Why there is no midrange driver:** with the subwoofer the system is already three-way, and the woofer and tweeter cover the midrange. A similar 165 mm woofer reaches 6 kHz and similar tweeters start at 3 to 3.5 kHz, so the ranges overlap. A midrange would need a 3-way crossover, a separate sealed chamber and a new front panel. What matters is the crossover frequency: about 3.5 to 5 kHz with drivers like these. The figures come from similar models, so check yours.
 
-Printed trims (edge profiles, corners, bezels, port flange, labels, feet): about 625 g of PETG, 45 g of TPU, 30 hours. Their two-colour 3MF files have not been opened in the slicer yet; the separate STL parts are included as a fallback.
+Printed trims (edge profiles, corners, bezels, port flange, labels, feet): about 635 g of PETG, 45 g of TPU, 30 hours. Their two-colour 3MF files open in Anycubic Slicer Next with both colours assigned, but have not been printed yet; the separate STL parts are included as a fallback.
 
 ## Software
 
@@ -189,7 +190,7 @@ Do **not** assign GPIO12 and GPIO13 in the GPIO Buttons plugin. Full instruction
 | `images/` | renders and wiring diagrams |
 | `downloads/` | everything in two zip files |
 
-File names are in Italian (`frontale` = front, `retro` = back, `solaio` = middle floor, `coperchio` = top, `supporto` = support, `schermo` = light shield, `corpo` = middle shell, `provino` = test piece).
+File names are in Italian (`frontale` = front, `retro` = back, `solaio` = middle floor, `coperchio` = top, `supporto` = support, `schermo` = light shield, `corpo` = middle shell).
 
 Volumio is a trademark of its owner. This is an independent project, not affiliated with or endorsed by Volumio.
 
