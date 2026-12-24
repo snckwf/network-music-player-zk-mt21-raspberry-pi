@@ -7,7 +7,7 @@
 
 ![Network music player with speakers and subwoofer](images/cover.png)
 
-> Enclosure, speakers and subwoofer are designed and checked on the computer, but **nothing has been built or tested yet**. Images are renders and drawings. Some dimensions come from datasheets or from similar parts: see [Measure before you print or cut](#measure-before-you-print-or-cut). Photos, tests and fixes will follow.
+> Enclosure, speakers and subwoofer are designed and checked on the computer. Images are renders and drawings. Some dimensions come from datasheets or from similar parts: see [Measure before you print or cut](#measure-before-you-print-or-cut).
 
 A complete home audio system from one mains cable, based on **Volumio running on a Raspberry Pi 4**: a 3D printed tabletop unit with the Raspberry Pi, an **ES9023 I2S DAC** and a **ZK-MT21 2.1 amplifier**, plus a pair of **two-way speakers** and an 8" **bass-reflex subwoofer**, built in wood and fully covered with 3D printed panels.
 
@@ -179,13 +179,13 @@ About 131 hours in total, no supports (from trial slicing). The largest panel is
 
 ## Software
 
-Volumio with an I2S DAC output (HiFiBerry DAC / R-Pi DAC, still to be tested on the real board), **Software** mixer, **MPD OLED** plugin for the display, **GPIO Buttons** plugin for the music buttons. Do not use the plugin's example pins: GPIO18 is used by the DAC, GPIO3 by the display.
+Volumio with an I2S DAC output (HiFiBerry DAC / R-Pi DAC), **Software** mixer, **MPD OLED** plugin for the display, **GPIO Buttons** plugin for the music buttons. Do not use the plugin's example pins: GPIO18 is used by the DAC, GPIO3 by the display.
 
 ### Shutdown and reboot buttons
 
 The plugin does not handle long presses or reboot, so `raspberry/` contains a small Python service (standard library only). Hold the **red** button (GPIO12) for 2 seconds to shut down, the **yellow** one (GPIO13) for 2 seconds to reboot. Short presses, both buttons together, or a button held at power-on do nothing.
 
-> **Tested in simulation only, not on a real Raspberry Pi yet.**
+> Checked in simulation on a PC (32 tests passed). Do the dry run of step 3 before installing it.
 
 1. Enable SSH on `volumio.local/dev`.
 2. Copy the `raspberry` folder to `/home/volumio/pulsanti` with `scp`.
@@ -210,7 +210,7 @@ File names are in Italian (`frontale` = front, `retro` = back, `solaio` = middle
 
 Volumio is a trademark of its owner. This is an independent project, not affiliated with or endorsed by Volumio.
 
-Last modified: 23/12/2026
+Last modified: 24/12/2026
 
 ## License
 

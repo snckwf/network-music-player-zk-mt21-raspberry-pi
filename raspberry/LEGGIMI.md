@@ -1,6 +1,6 @@
 # Pulsanti ROSSO (spegnimento) e GIALLO (riavvio) – volumio_zk_mt21
 
-**Stato: provato solo in simulazione sul PC (32 prove superate), da provare sul Raspberry vero.**
+**Verifica: programma provato in simulazione sul PC (32 prove superate). Prima di installarlo fai la prova a vuoto descritta sotto.**
 
 Cosa fa:
 

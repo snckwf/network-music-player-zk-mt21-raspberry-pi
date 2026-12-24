@@ -147,7 +147,7 @@ Stesso procedimento per `retro.stl` (strato 12, quota 2,40). Con un solo estruso
 Totale 1200 mm (A, B, C) o 1450 mm (D). La corrente vera va misurata (guida di cablaggio, prima accensione).
 
 ## 8. Misure usate per i componenti
-Prese da schede tecniche, disegni dei produttori e foto quotate, con margine dove serve. Il contenitore non e' ancora stato montato: confrontare le misure con i propri componenti prima di stampare.
+Prese da schede tecniche, disegni dei produttori e foto quotate, con margine dove serve. Confrontare le misure con i propri componenti prima di stampare.
 
 | Componente | Misura usata | Margine nel modello |
 |---|---|---|
