@@ -48,7 +48,7 @@ Ironing only the topmost surface keeps the nozzle off the green bottom of the le
 3. Measure display board, fans, power supplies and RCA plates.
 
 ## Extra materials
-20 M3 heat-set inserts and black countersunk M3 screws (full list in the guide), 2.5 mm self-tapping screws, 12 V white LED strip, soft washers for the display, 40x40 metal grilles, neutral black silicone, 4x50 and 3.5x20 countersunk wood screws, black MS polymer construction adhesive and black tape for the speakers.
+20 M3 heat-set inserts and black countersunk M3 screws (full list in the guide), 2.5 mm self-tapping screws, 12 V white LED strip, soft washers for the display, 40x40 metal grilles, a KCD11 rocker switch (10x15 mm, 3 A 250 V, panel hole 13.8 x 9.2 mm, soldered wires) and a 22 ohm 2.8 A NTC inrush limiter for the mains side, neutral black silicone, 4x50 and 3.5x20 countersunk wood screws, black MS polymer construction adhesive and black tape for the speakers.
 
 ## Safety
 Mains voltage inside: earth connection, T2A fuse and closed compartment are mandatory. Always unplug before opening. If you are not familiar with mains wiring, ask an electrician.
@@ -57,7 +57,7 @@ Mains voltage inside: earth connection, T2A fuse and closed compartment are mand
 Article (in Italian): https://www.emgi.it/2026/12/23/lettore-di-rete-volumio-ampli-casse-subwoofer/
 Files and drawings: https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi
 
-Last modified: 23/12/2026
+Last modified: 24/12/2026
 
 Volumio is a trademark of its owner; this is an independent project.
 Designed by Massimiliano Sandrin - https://www.emgi.it

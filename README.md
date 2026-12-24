@@ -43,7 +43,9 @@ Signal path: Volumio → I2S → DAC → ZK-MT21 → speakers and subwoofer.
 | LM2596 module | 2 | LEDs, slower fans |
 | 12 V white LED strip | ~1.2 m | 1.45 m with front D, piece lengths in the guide |
 | Dual RCA panel socket | 4 | RIGHT, LEFT, SUB, LINE OUT |
-| 230 V panel socket, T2A fuse, KCD1-101 switch | 1 | a double-pole switch is safer |
+| 230 V panel socket, T2A fuse | 1 | |
+| KCD11 rocker switch, 10×15 mm, 3 A 250 V, red | 1 | single pole, 13.8×9.2 mm panel hole, soldered wires (no crimp terminals) |
+| NTC inrush limiter, 22 Ω 2.8 A | 1 | in series with the live wire, after the switch |
 | 165 mm 4 Ω woofer / 98 mm tweeter / 2-way crossover | 2 each | speakers |
 | Dayton Audio SD215A-88 | 1 | 8" dual voice coil subwoofer |
 | Solid wood panel 1000×400×18 mm | 5 | 3 for the speakers, 2 for the subwoofer |
@@ -79,7 +81,7 @@ The complete screw and insert list is in the assembly guides.
 - One 4 Ω speaker per output. **Never join the output negatives together or to ground.**
 - ⚠️ **Never use 24 V** on this board: the main capacitor is rated 25 V. At 12 V the theoretical output is about 18 W per channel into 4 Ω.
 
-⚡ **230 V**: fuse and switch on the live wire, earth to the metal case of the 12 V supply and to the side fan grille. The KCD1-101 opens **one wire only**, so with a reversible plug live may still be present when it is off: **always unplug before opening**. If you are not familiar with mains voltage, ask an electrician.
+⚡ **230 V**: fuse and switch on the live wire, earth to the metal case of the 12 V supply and to the side fan grille. The switch is a **KCD11 rocker**, 10×15 mm, rated 3 A 250 V, with soldered wires. The two power supplies can draw a 30–60 A inrush at power-on, far beyond that contact, so a **22 Ω 2.8 A NTC** goes in series with the live wire after the switch: by calculation it cuts the inrush to about 15 A, it does not remove it. The NTC gets hot: keep it in free air, away from plastic and wires. For more margin use a double-pole switch with a declared inrush rating and adapt the panel hole. The KCD11 opens **one wire only**, so with a reversible plug live may still be present when it is off: **always unplug before opening**. If you are not familiar with mains voltage, ask an electrician.
 
 ### ZK-MT21 modification: automatic AUX at power-on
 

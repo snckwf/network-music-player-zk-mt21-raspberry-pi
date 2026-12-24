@@ -56,12 +56,12 @@ Tutti **senza supporti**. Strato 0,2, **primo strato 0,2** (serve per il cambio 
 | frontale_b | 1 | PETG verde + nero | faccia in alto, 100 % riempimento | 7 h 05 min | 32,7 nero + 89,7 verde |
 | frontale_c | 1 | PETG verde + nero | faccia in alto, 100 % riempimento | 7 h 06 min | 33,3 nero + 89,7 verde |
 | frontale_d | 1 | PETG verde + nero | faccia in alto, 100 % riempimento | 7 h 06 min | 31,9 nero + 89,0 verde |
-| retro (341,5 x 112,75 x 3) | 1 | PETG verde + nero | faccia (esterno) in alto, 100 % riempimento | 6 h 58 min | 33,6 nero + 86,4 verde |
+| retro (341,5 x 112,75 x 3) | 1 | PETG verde + nero | faccia (esterno) in alto, 100 % riempimento | 6 h 59 min | 33,7 nero + 86,6 verde |
 | supporto_frontale (336,4 x 59,6 x 21,2) | 1 | PETG nero | piastra sul piatto, schermi in alto | 2 h 44 min | 75,9 |
 | supporto_marchio (192 x 49,5 x 14,2) - A, B, C | 1 | PETG nero | fondo sul piatto | 56 min | 26,0 |
 | supporto_marchio_d (326 x 49,5 x 14,2) - solo D | 1 | PETG nero | fondo sul piatto | - | max 45 |
 | schermo_retro_1 ... 5 | 5 | PETG nero | fondo sul piatto | - | max 29 in tutto |
-| piastra_v0_retro | 1 | PETG V-0 | piatta, 100 % riempimento | - | 4,4 |
+| piastra_v0_retro | 1 | PETG V-0 | piatta, 100 % riempimento | - | 4,8 |
 | base (348 x 150) | 1 | PETG V-0 nero | fondo sul piatto | 10 h 14 min | 260 |
 | solaio (341,5 x 141,5) | 1 | PETG V-0 nero | piatto | 4 h 59 min | 114 |
 | corpo (348 x 150) | 1 | PETG nero | capovolto | 3 h 59 min | 82 |
@@ -120,7 +120,7 @@ Stesso procedimento per `retro.stl` (strato 12, quota 2,40). Con un solo estruso
   - **pannelli: filamento 1 = NERO, filamento 2 = VERDE** (il verde stampa per primo);
   - **manopole: filamento 1 = VERDE, filamento 2 = NERO** (il nero stampa per primo).
 - Prima di stampare, dopo "Taglia 1 piastra":
-  1. la tabella dei filamenti deve avere **due righe con grammi diversi da zero**: frontale 32,7 nero + 89,7 verde (variante B), retro 33,6 nero + 86,4 verde, manopole 9,3 nero + 1,4 verde;
+  1. la tabella dei filamenti deve avere **due righe con grammi diversi da zero**: frontale 32,7 nero + 89,7 verde (variante B), retro 33,7 nero + 86,6 verde, manopole 9,3 nero + 1,4 verde;
   2. in "Anteprima" strato 11 (2,20) tutto verde, strato 12 (2,40) nero con le scritte vuote;
   3. con il caricatore ACE, alla finestra di invio: pannelli filamento 1 -> PETG NERO, 2 -> PETG VERDE; manopole filamento 1 -> PLA VERDE, 2 -> PLA NERO.
      Devono comparire **tutti e due** gli slot: se ne compare uno solo, annullare.
