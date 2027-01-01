@@ -10,7 +10,7 @@ Parts list, costs, wiring, 3D parts, assembly and settings are all explained the
 
 ## 📦 Download
 
-**[volumio-player-zk-mt21-electronics.zip](https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi/raw/main/volumio-player-zk-mt21-electronics.zip)** (1.3 MB): the code for the shutdown and reboot buttons, the wiring diagrams and the illustrated wiring guide.
+**[volumio-player-zk-mt21-electronics.zip](https://github.com/snckwf/network-music-player-zk-mt21-raspberry-pi/raw/main/volumio-player-zk-mt21-electronics.zip)** (1.3 MB): the code for the shutdown and reboot buttons, the wiring diagrams and the illustrated wiring guide, with the button board step by step.
 
 The 3D parts, the assembly guide and the complete project are [in the article](https://www.emgi.it/en/2026/12/23/volumio-network-player-amplifier-speakers-subwoofer/).
 
